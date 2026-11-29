@@ -7,7 +7,7 @@ pubDate: 2026-10-24
 category: "Project"
 ---
 
-![Ảnh bìa Ramify](/portfolio/images/blog/ramify/hero.png)
+<img src="/portfolio/images/blog/ramify/hero.webp" alt="Ảnh bìa Ramify" loading="lazy" decoding="async" />
 
 ## Mọi thứ bắt đầu từ một khó khăn cá nhân
 
@@ -68,7 +68,7 @@ Dù không đạt giải trong cuộc thi, AI Riser Vietnam vẫn mang lại cho
 một trải nghiệm đáng giá: cơ hội thử nghiệm với AI và biến một ý tưởng
 cá nhân thành một sản phẩm thực tế.
 
-![Chứng nhận AI Riser Vietnam](/portfolio/images/blog/ramify/certificate.png)
+<img src="/portfolio/images/blog/ramify/certificate.webp" alt="Chứng nhận AI Riser Vietnam" loading="lazy" decoding="async" />
 
 ## Những điều Ramify mang lại cho mình
 

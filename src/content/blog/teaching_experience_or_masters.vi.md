@@ -2,12 +2,12 @@
 title: "Giáo viên nên tiếp tục tích lũy kinh nghiệm giảng dạy hay đầu tư cho một tấm bằng thạc sĩ?"
 description: "Từ Assignment Week 4 của Aspire Leaders Program, mình nhìn lại một trăn trở trong hành trình giảng dạy và tìm cách cân bằng giữa kinh nghiệm thực tế với việc học lên cao."
 language: "vi"
-coverImage: "/images/blog/ALP/hero.png"
+coverImage: "/images/blog/ALP/hero.webp"
 translationKey: "teaching-experience-or-masters"
 pubDate: 2026-11-15
 category: "Reflection"
 ---
-![hero iamge](/portfolio/images/blog/ALP/hero.png)
+<img src="/portfolio/images/blog/ALP/hero.webp" alt="Kinh nghiệm giảng dạy" loading="lazy" decoding="async" />
 
 Gần đây, mình có cơ hội tham gia **Aspire Leaders Program (ALP)**, một chương trình phát triển năng lực lãnh đạo dành cho người trẻ. Trong khóa học, mình được thực hành cách xác định vấn đề, tìm kiếm giải pháp và dự đoán kết quả thông qua các bài tập thực tế.
 

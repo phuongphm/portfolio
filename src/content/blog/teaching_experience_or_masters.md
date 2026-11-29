@@ -1,13 +1,13 @@
 ---
 title: "Should Teachers Keep Building Classroom Experience or Invest in a Master's Degree?"
 description: "Inspired by Assignment Week 4 of the Aspire Leaders Program, I reflect on a question in my teaching journey and how to balance practical experience with postgraduate study."
-coverImage: "/images/blog/ALP/hero.png"
+coverImage: "/images/blog/ALP/hero.webp"
 language: "en"
 translationKey: "teaching-experience-or-masters"
 pubDate: 2026-11-15
 category: "Reflection"
 ---
-![hero iamge](/portfolio/images/blog/ALP/hero.png)
+<img src="/portfolio/images/blog/ALP/hero.webp" alt="Teaching experience" loading="lazy" decoding="async" />
 
 Recently, I had the opportunity to join the **Aspire Leaders Program (ALP)**, a leadership development program for young adults. During the program, I practiced identifying problems, looking for solutions, and anticipating outcomes through real-world assignments.
 

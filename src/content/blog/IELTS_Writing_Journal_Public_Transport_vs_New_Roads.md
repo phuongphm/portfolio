@@ -12,7 +12,7 @@ category: "Study"
 
 # MY IELTS WRITING JOURNAL
 
-<img src="/portfolio/images/blog/transport/hero.webp" alt="Public transport and new roads" width="1672" height="941" fetchpriority="high" decoding="async" />
+<img src="/portfolio/images/blog/transport/hero.webp" alt="Public transport and new roads" width="1400" height="788" fetchpriority="high" decoding="async" />
 
 
 ## Essay 01 \| Public Transport vs. New Roads
@@ -62,7 +62,7 @@ roads also helps local areas increase their economic value.
 
 ## 3. My Mind Map
 
-<img src="/portfolio/images/blog/transport/mindmap.webp" alt="Mind map" width="3706" height="2667" loading="lazy" decoding="async" />
+<img src="/portfolio/images/blog/transport/mindmap.webp" alt="Mind map" width="1800" height="1295" loading="lazy" decoding="async" />
 
 I created this mind map after writing my essay to review the main
 arguments and supporting ideas.

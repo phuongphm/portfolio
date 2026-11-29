@@ -1,12 +1,12 @@
 ---
 title: "RAMIFY - When Ideas Need Room to Grow"
 description: "An AI-powered IELTS Writing Task 2 assistant for brainstorming, developing, and organizing ideas."
-coverImage: "/images/blog/ramify/ramify.png"
+coverImage: "/images/blog/ramify/ramify.webp"
 pubDate: 2026-10-24
 category: "Project"
 ---
 
-![hero image](/portfolio/images/blog/ramify/hero.png)
+<img src="/portfolio/images/blog/ramify/hero.webp" alt="Ramify" loading="lazy" decoding="async" />
 
 ## It started with a personal struggle
 Have you ever looked at an IELTS Writing Task 2 question and struggled
@@ -66,7 +66,7 @@ Although I did not win the competition, participating in AI Riser
 Vietnam gave me a valuable opportunity to experiment with AI and turn a
 personal idea into a working project.
 
-![certificate iamge](/portfolio/images/blog/ramify/certificate.png)
+<img src="/portfolio/images/blog/ramify/certificate.webp" alt="AI Riser Vietnam certificate" loading="lazy" decoding="async" />
 
 ## What Ramify taught me
 

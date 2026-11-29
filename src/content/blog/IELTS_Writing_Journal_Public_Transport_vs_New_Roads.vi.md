@@ -12,7 +12,7 @@ category: "Study"
 
 ## Hành trình tự học IELTS Writing của mình
 
-<img src="/portfolio/images/blog/transport/hero.webp" alt="Giao thông công cộng và đường mới" width="1672" height="941" fetchpriority="high" decoding="async" />
+<img src="/portfolio/images/blog/transport/hero.webp" alt="Giao thông công cộng và đường mới" width="1400" height="788" fetchpriority="high" decoding="async" />
 
 
 ## Essay 01 \| Public Transport vs. New Roads
@@ -63,7 +63,7 @@ roads also helps local areas increase their economic value.
 ## 3. Đây là Mind Map dàn ý của bài
 Sau khi hoàn thành bài viết, mình tổng hợp từ vựng và các ý thành một mind-map hoàn chỉnh
 
-<img src="/portfolio/images/blog/transport/mindmap.webp" alt="Sơ đồ tư duy" width="3706" height="2667" loading="lazy" decoding="async" />
+<img src="/portfolio/images/blog/transport/mindmap.webp" alt="Sơ đồ tư duy" width="1800" height="1295" loading="lazy" decoding="async" />
 
 ## 4. Những từ vựng hay mình học được
 
