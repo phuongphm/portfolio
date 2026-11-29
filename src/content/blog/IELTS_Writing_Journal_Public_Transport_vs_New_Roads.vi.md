@@ -5,14 +5,14 @@ description: My IELTS Writing Task 2 practice essay, mind map, and
 language: "vi"
 title: "My IELTS Writing Journal: Public Transport vs. New Roads"
 translationKey: ielts-writing-journal-public-transport-vs-new-roads
-coverImage: "/images/blog/transport/hero.png"
+coverImage: "/images/blog/transport/hero.webp"
 pubDate: 2026-11-29
 category: "Study"
 ---
 
 ## Hành trình tự học IELTS Writing của mình
 
-![hero iamge](/portfolio/images/blog/transport/hero.png)
+<img src="/portfolio/images/blog/transport/hero.webp" alt="Giao thông công cộng và đường mới" width="1672" height="941" fetchpriority="high" decoding="async" />
 
 
 ## Essay 01 \| Public Transport vs. New Roads
@@ -63,7 +63,7 @@ roads also helps local areas increase their economic value.
 ## 3. Đây là Mind Map dàn ý của bài
 Sau khi hoàn thành bài viết, mình tổng hợp từ vựng và các ý thành một mind-map hoàn chỉnh
 
-![mindmap iamge](/portfolio/images/blog/transport/mindmap.png)
+<img src="/portfolio/images/blog/transport/mindmap.webp" alt="Sơ đồ tư duy" width="3706" height="2667" loading="lazy" decoding="async" />
 
 ## 4. Những từ vựng hay mình học được
 

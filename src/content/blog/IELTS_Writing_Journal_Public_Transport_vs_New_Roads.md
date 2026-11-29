@@ -5,14 +5,14 @@ description: My IELTS Writing Task 2 practice essay, mind map, and
 language: en
 title: "My IELTS Writing Journal: Public Transport vs. New Roads"
 translationKey: ielts-writing-journal-public-transport-vs-new-roads
-coverImage: "/images/blog/transport/hero.png"
+coverImage: "/images/blog/transport/hero.webp"
 pubDate: 2026-11-29
 category: "Study"
 ---
 
 # MY IELTS WRITING JOURNAL
 
-![hero iamge](/portfolio/images/blog/transport/hero.png)
+<img src="/portfolio/images/blog/transport/hero.webp" alt="Public transport and new roads" width="1672" height="941" fetchpriority="high" decoding="async" />
 
 
 ## Essay 01 \| Public Transport vs. New Roads
@@ -62,7 +62,7 @@ roads also helps local areas increase their economic value.
 
 ## 3. My Mind Map
 
-![mindmap iamge](/portfolio/images/blog/transport/mindmap.png)
+<img src="/portfolio/images/blog/transport/mindmap.webp" alt="Mind map" width="3706" height="2667" loading="lazy" decoding="async" />
 
 I created this mind map after writing my essay to review the main
 arguments and supporting ideas.
