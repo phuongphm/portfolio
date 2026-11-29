@@ -208,4 +208,63 @@ const coverImageUrl = coverImage
   .blog-content :global(strong) {
     color: #20372b;
   }
+
+  .blog-content :global(table) {
+    width: 100%;
+    margin-top: 1.25rem;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid rgba(32, 55, 43, 0.18);
+    border-radius: 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .blog-content :global(th),
+  .blog-content :global(td) {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.65;
+  }
+
+  .blog-content :global(th) {
+    background: #20372b;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .blog-content :global(th:first-child),
+  .blog-content :global(td:first-child) {
+    width: 42%;
+  }
+
+  .blog-content :global(td) {
+    color: #596a5c;
+  }
+
+  .blog-content :global(tr:not(:last-child) td),
+  .blog-content :global(tr:not(:last-child) th) {
+    border-bottom: 1px solid rgba(32, 55, 43, 0.13);
+  }
+
+  .blog-content :global(th:not(:last-child)),
+  .blog-content :global(td:not(:last-child)) {
+    border-right: 1px solid rgba(32, 55, 43, 0.13);
+  }
+
+  .blog-content :global(tbody tr:nth-child(even) td) {
+    background: rgba(229, 234, 220, 0.45);
+  }
+
+  @media (max-width: 640px) {
+    .blog-content :global(table) {
+      font-size: 0.875rem;
+    }
+
+    .blog-content :global(th),
+    .blog-content :global(td) {
+      padding: 0.65rem 0.75rem;
+    }
+  }
 </style>
